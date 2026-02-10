@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Business Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <div class="logo" id="logo">
+                    <div class="logo-icon">S</div>
+                    <div class="logo-text">Stackly<span>.</span></div>
+                </div>
+                
+                <!-- Mobile menu toggle -->
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <!-- Navigation - FIXED: All nav links have data-page for underline -->
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-page="services">Services</a></li>
+                        <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                        <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                        <li><a href="#" class="nav-link fake-link" data-page="products">Products</a></li>
+                        <li><a href="#" class="nav-link fake-link" data-page="solutions">Solutions</a></li>
+                        <li><a href="#" class="nav-link fake-link" data-page="resources">Resources</a></li>
+                        <li><a href="#" class="nav-btn get-started-btn fake-link" data-page="get-started">Get Started</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page-section active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Transform Your Business With <span class="highlight">Intelligent Solutions</span></h1>
+                        <p class="hero-subtitle">Stackly provides cutting-edge business solutions that drive growth, optimize operations, and maximize ROI for enterprises of all sizes.</p>
+                        <div class="hero-btns">
+                            <button class="btn btn-primary get-started-btn fake-link" data-page="get-started">Get Started</button>
+                            <button class="btn btn-secondary" id="learnMoreBtn">Learn More</button>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <div class="stat-number">250+</div>
+                                <div class="stat-text">Clients Worldwide</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">98%</div>
+                                <div class="stat-text">Client Satisfaction</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-text">Industry Experts</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="floating-shape shape-1"></div>
+                        <div class="floating-shape shape-2"></div>
+                        <div class="floating-shape shape-3"></div>
+                        <div class="main-image">
+                            <i class="fas fa-chart-network"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <!-- Features Section -->
+                <div class="features">
+                    <div class="section-title">
+                        <h2>Why Choose <span class="highlight">Stackly</span>?</h2>
+                        <p>We provide comprehensive business solutions designed to address your unique challenges and goals.</p>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Data Analytics</h3>
+                            <p>Transform raw data into actionable insights with our advanced analytics platform.</p>
+                            <a href="#" class="feature-link fake-link" data-page="learn-more-1">Learn More →</a>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>Process Automation</h3>
+                            <p>Streamline operations and reduce manual tasks with intelligent automation solutions.</p>
+                            <a href="#" class="feature-link fake-link" data-page="learn-more-2">Learn More →</a>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Enterprise Security</h3>
+                            <p>Protect your digital assets with our multi-layered security framework and protocols.</p>
+                            <a href="#" class="feature-link fake-link" data-page="learn-more-3">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Page -->
+        <section id="services" class="page-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our <span class="highlight">Premium</span> Services</h2>
+                    <p>We offer a comprehensive suite of services to address every aspect of your business needs.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Digital Transformation</h3>
+                            <p>Modernize your business processes with cutting-edge digital solutions that improve efficiency and customer experience.</p>
+                            <a href="#" class="service-link fake-link" data-page="explore-service-1">Explore Service →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-img">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Cloud Solutions</h3>
+                            <p>Migrate, manage, and optimize your cloud infrastructure with our expert cloud consulting services.</p>
+                            <a href="#" class="service-link fake-link" data-page="explore-service-2">Explore Service →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-img">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>AI & Machine Learning</h3>
+                            <p>Leverage artificial intelligence to gain competitive advantages and automate complex tasks.</p>
+                            <a href="#" class="service-link fake-link" data-page="explore-service-3">Explore Service →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-img">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Mobile Solutions</h3>
+                            <p>Develop powerful mobile applications that engage customers and streamline business operations.</p>
+                            <a href="#" class="service-link fake-link" data-page="explore-service-4">Explore Service →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Page -->
+        <section id="about" class="page-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About <span class="highlight">Stackly</span></h2>
+                    <p>Learn about our mission, values, and the team behind our success.</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Driving Business Innovation Since 2015</h2>
+                        <p>Stackly Business Solutions was founded with a simple mission: to help businesses leverage technology to solve complex challenges and achieve sustainable growth.</p>
+                        <p>Our team of experts combines deep industry knowledge with technical expertise to deliver solutions that drive real results. We believe in building long-term partnerships with our clients, working collaboratively to understand their unique needs and deliver tailored solutions.</p>
+                        
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">250+</span>
+                                <span>Clients Worldwide</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">98%</span>
+                                <span>Client Satisfaction</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">50+</span>
+                                <span>Industry Experts</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary get-started-btn fake-link" data-page="partner">Partner With Us</button>
+                    </div>
+                    
+                    <div class="about-image">
+                        <div class="image-container">
+                            <div class="floating-element el-1"></div>
+                            <div class="floating-element el-2"></div>
+                            <div class="image-placeholder">
+                                <i class="fas fa-users"></i>
+                                <p>Our Expert Team</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Page -->
+        <section id="contact" class="page-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Contact <span class="highlight">Us</span></h2>
+                    <p>Get in touch with our team to discuss how we can help transform your business.</p>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-form-wrapper">
+                        <div class="contact-form">
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" class="form-control" placeholder="Enter subject" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" class="form-control" rows="5" placeholder="Enter your message" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 404 Page (Hidden by default) -->
+        <section id="error-page" class="page-section">
+            <!-- 404 content will be loaded via JavaScript -->
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo" id="footerLogo">
+                        <div class="logo-icon">S</div>
+                        <div class="logo-text">Stackly<span>.</span></div>
+                    </div>
+                    <p>Stackly provides innovative business solutions that drive growth, optimize operations, and maximize ROI for enterprises worldwide.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon fake-link" data-page="twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon fake-link" data-page="linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon fake-link" data-page="facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon fake-link" data-page="instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" class="footer-link" data-page="home">Home</a></li>
+                        <li><a href="#" class="footer-link" data-page="services">Services</a></li>
+                        <li><a href="#" class="footer-link" data-page="about">About</a></li>
+                        <li><a href="#" class="footer-link" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Legal Links - All show 404 page -->
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#" class="footer-link fake-link" data-page="privacy">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link fake-link" data-page="terms">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link fake-link" data-page="cookie">Cookie Policy</a></li>
+                        <li><a href="#" class="footer-link fake-link" data-page="gdpr">GDPR Compliance</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Our Products - All show 404 page -->
+                <div class="footer-links">
+                    <h4>Our Products</h4>
+                    <ul class="products-list">
+                        <li><a href="#" class="footer-link fake-link" data-page="stackly-business"><i class="fas fa-briefcase"></i> Stackly Business</a></li>
+                        <li><a href="#" class="footer-link fake-link" data-page="stackly-premix"><i class="fas fa-cube"></i> Stackly Premix</a></li>
+                        <li><a href="#" class="footer-link fake-link" data-page="stackly-paymex"><i class="fas fa-credit-card"></i> Stackly Paymex</a></li>
+                        <li><a href="#" class="footer-link fake-link" data-page="stackly-website"><i class="fas fa-globe"></i> www.stacklybusiness.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Stackly Business Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
